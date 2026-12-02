@@ -90,14 +90,6 @@ This project taught me:
 Most importantly, it reinforced my passion for Virtual and Augmented Reality development.
 
 ---
-## Lessons Learned
-
-This project was my introduction to Virtual Reality development and taught me how software engineering principles translate into immersive applications. It strengthened my understanding of Unity, real-time physics, VR interaction design, debugging complex systems, and user experience within virtual environments.This project challenged me to learn an entirely new technology stack while applying software engineering principles in a VR environment.
-
-Most importantly, it confirmed my interest in XR development and motivated me to continue learning more about virtual and augmented reality technologies.
-
----
-
 ## Future Improvements
 
 If I continue this project I would like to add:
@@ -118,7 +110,7 @@ If I continue this project I would like to add:
 Clone the repository
 
 ```bash
-git clone https://github.com/NathanielR87/VR-CarnivalGame.git
+git clone https://github.com/NathanielR87/VR-Carnival-An-Immersive-Virtual-Reality-Carnival-Experience.git
 ```
 
 Open the project in Unity.
